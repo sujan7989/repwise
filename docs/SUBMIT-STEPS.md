@@ -1,8 +1,8 @@
 # What you still have to do to submit
 
-Everything that can be built is built. Three things are yours, because they need your accounts or your face, and they take about an hour in total.
+Everything that can be built is built, and everything that does not need your accounts is done: the app is hosted, the source is on GitHub, the demo video is cut. What is left is the Drive folder and the email, about fifteen minutes.
 
-**The short version:** put the code on your GitHub, record a 3-minute demo, then put five items in one Drive folder and email the link to discovertalent.team@gmail.com by **11:59 PM IST on Saturday 2 January 2027**.
+**The short version:** put the five items in one Drive folder, share it, and email the link to discovertalent.team@gmail.com by **11:59 PM IST on Saturday 2 January 2027**. Watch the demo once first, and read the AI notes line about how it was made.
 
 ---
 
