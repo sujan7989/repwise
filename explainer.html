@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Repwise — how it works and how to present it</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 13mm 14mm 12mm; }
+  :root { --ink:#101413; --muted:#5b6560; --line:#dfe4df; --accent:#5f8f00; --accent-soft:#f1f8e3; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { font-family:'Manrope',-apple-system,'Segoe UI',Arial,sans-serif; color:var(--ink);
+         font-size:8.75pt; line-height:1.38; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .kicker { font-size:7.4pt; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); }
+  h1 { font-size:17pt; line-height:1.05; letter-spacing:-0.03em; margin:0 0 1.4mm; font-weight:800; }
+  .byline { color:var(--muted); font-size:8pt; margin:0 0 4mm; }
+  h2 { font-size:7.8pt; font-weight:800; letter-spacing:0.14em; text-transform:uppercase;
+       margin:4mm 0 1.4mm; padding-bottom:1mm; border-bottom:0.5pt solid var(--line); color:var(--muted); }
+  h3 { font-size:10pt; margin:3.2mm 0 1mm; font-weight:800; letter-spacing:-0.01em; }
+  p { margin:0 0 1.7mm; }
+  ul, ol { margin:0 0 1.7mm; padding-left:4.4mm; }
+  li { margin-bottom:1mm; }
+  b, strong { font-weight:700; }
+  code { font-family:ui-monospace,'SF Mono',Menlo,monospace; font-size:8.2pt; background:#f4f6f3; padding:0.2mm 1mm; border-radius:1mm; }
+  table { width:100%; border-collapse:collapse; margin:0 0 2mm; }
+  th { text-align:left; font-size:7.2pt; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted);
+       font-weight:800; border-bottom:0.5pt solid var(--line); padding:0 2mm 1mm 0; }
+  td { vertical-align:top; padding:1.4mm 2mm 1.4mm 0; border-bottom:0.4pt solid #eef1ee; }
+  td:first-child { width:12%; font-weight:800; color:var(--accent); }
+  td:nth-child(2) { width:30%; font-weight:700; }
+  .shots { display:grid; grid-template-columns:repeat(4, 1fr); gap:3mm; margin:2mm 0 1mm; }
+  .shots figure { margin:0; }
+  .shots img { width:100%; border:0.5pt solid var(--line); border-radius:2mm; display:block; }
+  .shots figcaption { font-size:7pt; color:var(--muted); margin-top:1mm; text-align:center; }
+  .callout { background:var(--accent-soft); border-left:2pt solid var(--accent); padding:2mm 2.8mm; margin:0 0 2mm; }
+  .callout b { display:block; font-size:7.2pt; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin-bottom:0.8mm; }
+  .qa { margin:0 0 1.5mm; }
+  .qa b { display:block; }
+  .qa span { color:var(--muted); }
+  .foot { margin-top:4mm; padding-top:2mm; border-top:0.5pt solid var(--line); color:var(--muted); font-size:7.6pt; }
+  .files td:first-child { width: 34%; font-weight: 700; color: var(--ink); }
+  .files td:nth-child(2) { font-weight: 400; }
+  table, .shots, .qa, .callout { page-break-inside: avoid; }
+  h2, h3 { page-break-after: avoid; }
+</style>
+</head>
+<body>
+
+<div class="kicker">Round 2 &middot; explainer</div>
+<h1>Repwise: what it does, how it works, and how to present it</h1>
+<p class="byline"><strong>Akkisetty Sujan Kumar Reddy</strong> &nbsp;·&nbsp; read this once before the demo; it is everything a judge can ask about</p>
+
+<div class="shots">
+  <figure><img src="file:///downloads/shots/01-onboarding.png" alt="Onboarding" /><figcaption>Onboarding, four steps</figcaption></figure>
+  <figure><img src="file:///downloads/shots/05-today.png" alt="Today" /><figcaption>Today: one decision</figcaption></figure>
+  <figure><img src="file:///downloads/shots/07-session.png" alt="Session" /><figcaption>The rep, timed</figcaption></figure>
+  <figure><img src="file:///downloads/shots/08-today-done.png" alt="Done" /><figcaption>Done, and the line moved</figcaption></figure>
+</div>
+<div class="shots">
+  <figure><img src="file:///downloads/shots/09-squad.png" alt="Squad" /><figcaption>Squad: one shared line</figcaption></figure>
+  <figure><img src="file:///downloads/shots/11-plan.png" alt="Plan" /><figcaption>Plan: the week, and why</figcaption></figure>
+  <figure><img src="file:///downloads/shots/12-you.png" alt="You" /><figcaption>You: days shown, not streaks</figcaption></figure>
+  <figure><img src="file:///downloads/shots/13-today-stepup.png" alt="After a not-today" /><figcaption>Tomorrow after a "not today"</figcaption></figure>
+</div>
+
+<h2>What it is, in one paragraph</h2>
+<p>Repwise gives a beginner one small movement a day, sized to the time they actually have, and puts it on a progress line their friends push with them. Saying "not today" is a button, and it makes tomorrow smaller instead of restarting anything. There is no login, no account and no server: it opens from a link in any browser, and the only data is what the person typed on their own phone.</p>
+
+<h2>How it answers the brief's four questions</h2>
+<table>
+  <tr><th></th><th>The question</th><th>The answer in Repwise</th></tr>
+  <tr><td>1</td><td>What brings someone back on day 2, day 7, and after a missed day?</td><td>The ask is one rep, so day 2 is never a decision about a workout. On day 7 the line shows what the squad has built together. After a missed day the app shrinks tomorrow and says why, so the return is small enough to actually happen.</td></tr>
+  <tr><td>2</td><td>Which interactions make a workout something to look forward to?</td><td>Seeing the line move when you log, and one-tap cheers on a friend's day. No comments, no photos, no performance.</td></tr>
+  <tr><td>3</td><td>What can friends do here that they cannot do in a group chat?</td><td>One shared line that only moves when somebody actually moves. A chat can say "well done"; it cannot show four people's week as one bar, and it cannot notice that one of them has gone quiet.</td></tr>
+  <tr><td>4</td><td>Why would a 20-year-old choose this and tell a friend?</td><td>Because it does not ask for a gym, a plan, money or an audience. The thing you send a friend is the invite code and one sentence: "we're doing ten minutes a day, join the line."</td></tr>
+</table>
+
+<h2>How it works, in three parts</h2>
+
+<h3>1. One object in the browser</h3>
+<p>All state lives under one key in <code>localStorage</code>: the four onboarding answers, a list of logged reps (<code>date</code>, <code>activity</code>, <code>minutes</code>), a list of "not today" dates, a list of cheers, and the squad. Dates are local calendar days, so a rep logged at 1am counts for that day. Nothing is sent anywhere; there is no fetch in the codebase.</p>
+
+<h3>2. The coach: five rules, first match wins</h3>
+<table>
+  <tr><th>#</th><th>When</th><th>What you get, and the sentence the app shows</th></tr>
+  <tr><td>1</td><td>No history at all</td><td>Exactly the time you said you have, in the gentlest movement for your goal. "Your first rep, sized to the 10 minutes you said you have."</td></tr>
+  <tr><td>2</td><td>Three or more days since the last rep</td><td>60% of the usual time. "It has been 4 days. Today is smaller on purpose, because coming back is the win."</td></tr>
+  <tr><td>3</td><td>You said "not today" yesterday</td><td>Five minutes smaller, not a reset. "You said not today yesterday, so today is 5 minutes smaller."</td></tr>
+  <tr><td>4</td><td>You logged yesterday and the day before</td><td>Five minutes bigger, capped at thirty. "Two days in a row. A small step up to 15 minutes, still one rep."</td></tr>
+  <tr><td>5</td><td>Anything else</td><td>Same time, next movement in the rotation. "Same 10 minutes as usual, a different movement so it does not get boring."</td></tr>
+</table>
+<p>The whole coach is one function in <code>src/coach.js</code>. The Plan screen projects the rest of the week by running that same function against a simulated log, so what you see is what the code will actually produce, not a mock.</p>
+
+<h3>3. The screens</h3>
+<p><b>Onboarding</b> asks four things (name, goal, honest minutes, starting point). <b>Today</b> is one card, one number, two buttons. <b>Session</b> is a plain count-up timer with a note saying stopping early still counts. <b>Squad</b> is the line, the friends and one-tap cheers. <b>Plan</b> is the week and the rules. <b>You</b> is what it knows, and the delete button.</p>
+
+<h2>The squad line, precisely</h2>
+<p>The weekly goal is four reps per person, so a squad of four is aiming at sixteen. Your own reps come from your log; the sample friends produce zero or one rep a day, from a fixed hash of their id and the date, so the squad looks alive but never flickers between renders. The bar shows total against goal, capped at 100%. <b>The sample friends are the one thing in this build that is simulated, and the app says so on the Squad screen.</b> Say that out loud in the demo before a judge finds it.</p>
+
+<h2>How to present it in two minutes</h2>
+<ol>
+  <li><b>Open on Today (20s).</b> "This is the whole app. One rep, ten minutes, because that is what I said I have. Two buttons: Start, or Not today."</li>
+  <li><b>Tap "Why 10 minutes?" (15s).</b> "Every suggestion tells you which rule it came from. It is five rules, not a model. I can explain any of them."</li>
+  <li><b>Start, let the timer run, tap I'm done (25s).</b> "It counts up, and stopping early still counts as the rep. The bar is not the workout, the rep is."</li>
+  <li><b>Back on Today, point at the line (20s).</b> "The line moved because I moved. It is one bar for the whole squad, so it only goes up when somebody actually does something."</li>
+  <li><b>Squad tab (20s).</b> "Friends, their day, and one tap to cheer. No comments, no feed. The friends here are sample data; real sync is the next build."</li>
+  <li><b>Plan tab (20s).</b> "Here is the part I care about: if I say not today, tomorrow comes back five minutes smaller. The plan bends instead of resetting. That is the answer to 'after a missed day'."</li>
+  <li><b>Close (15s).</b> "One loop, five rules, no login, no server, nothing leaves the phone. What I would build next is the sync layer and a reminder at the person's own time."</li>
+</ol>
+
+<h2>If a judge asks</h2>
+<div class="qa"><b>"Where is the AI?"</b><span>The coach is rules, on purpose: it needs no API key, works offline, and can justify every suggestion on screen. The honest use of AI is in how it was built (see AI notes). Free-text logging is where a model genuinely belongs next.</span></div>
+<div class="qa"><b>"Why no backend?"</b><span>Because the brief asks for a link that opens in any browser with no login. A static build gets that in one file. Sync is a real next step, not something I am pretending to have.</span></div>
+<div class="qa"><b>"What happens if two friends use it?"</b><span>Right now they do not see each other's reps: the squad is sample data on the device. The fix is a small Express + MongoDB service and an invite code, which is the first thing on my next list.</span></div>
+<div class="qa"><b>"What would you change first?"</b><span>The reminder. The line is the reason to come back; a nudge at the person's own time is the reason to remember.</span></div>
+<div class="qa"><b>"What is wrong with it?"</b><span>It has no real social layer yet, it assumes people will trust a browser to hold their history, and the coach cannot understand free text. I would rather say that than pretend.</span></div>
+<div class="qa"><b>"Make a small change live."</b><span>The safest live change: in <code>src/coach.js</code>, change the step-up rule from <code>base + 5</code> to <code>base + 2</code>, or change <code>Math.min(30, …)</code> to <code>Math.min(20, …)</code>. It is one line, it is the rule the Plan screen quotes, and it rebuilds in a second.</span></div>
+
+<h2>What is in the repository</h2>
+<table class="files">
+  <tr><th>File</th><th>What it does</th></tr>
+  <tr><td><code>src/coach.js</code></td><td>The five rules and the week projection. The file to read first.</td></tr>
+  <tr><td><code>src/store.js</code></td><td>Persistence, date helpers, squad maths, stats.</td></tr>
+  <tr><td><code>src/App.jsx</code></td><td>State, tabs, the session overlay, toasts.</td></tr>
+  <tr><td><code>src/screens/</code></td><td>Six screens, one file each.</td></tr>
+  <tr><td><code>src/styles.css</code></td><td>The brief's tokens, and every layout rule.</td></tr>
+  <tr><td><code>dist-single/index.html</code></td><td>The whole app in one file. This is what is hosted.</td></tr>
+</table>
+
+<h2>Limits, said plainly</h2>
+<ul>
+  <li>The squad is sample data on the device. No real friend sees your reps yet.</li>
+  <li>Clearing browser data clears the app. That is the trade for having no accounts.</li>
+  <li>Three movements, no equipment, no progression beyond time. That is deliberate for a beginner, and it is also the ceiling of the current coach.</li>
+  <li>No medical, weight-loss or nutrition claims anywhere in the app or the copy, on purpose.</li>
+</ul>
+
+<div class="foot">Repwise · explainer · January 2027 · screenshots are of the build in this folder, taken at 390&times;844</div>
+
+</body>
+</html>
