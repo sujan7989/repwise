@@ -16,9 +16,11 @@ To redeploy later: open `https://app.netlify.com/projects/repwise-sujan` and dro
 
 **If you would rather host it yourself on GitHub Pages** (not needed, the Netlify link works): create a public repo, upload `index.html` from `repwise-app.zip`, Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save. The link is `https://<your-username>.github.io/<repo>/`.
 
-## 2. Put the source on GitHub (10 minutes) — the one thing not done for you
+## 2. The source is on GitHub
 
-Your GitHub is connected to us for reading only: the connection can list your repos and read files, but it cannot create a repo or push code, and there is no saved GitHub login to sign in with. So this last step is yours.
+**Repo:** https://github.com/sujan7989/repwise — public, with the README a judge reads, the full `src/`, `docs/`, `tools/` and `dist-single/`.
+
+Nothing to do here unless you want to change something. If you do, edit on GitHub or clone it and push; the folder is the same as `repwise-source.zip`.
 
 1. Create a public repo called `repwise` at `https://github.com/new` (owner `sujan7989`, Public, no README — you are pushing one).
 2. Unzip `repwise-source.zip`, then in that folder:
